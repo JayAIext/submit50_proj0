@@ -1,0 +1,100 @@
+
+.link{
+    position: fixed;
+    display: flex;
+    gap: 15px;
+    top: 10px;
+    right: 10px;
+    font-size: 20px;
+}
+
+#form1{
+    display: flex;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+
+.search{
+    height: 25px;
+    width: 120px;
+    display: flex;
+}
+
+.button-row{
+    display: flex;
+    gap: 10px
+}
+.text{
+   border-radius: 8px;
+   height: 25px;
+   width: 600px;
+}
+
+/* advancedSearch */
+
+#centerMoogle{
+    font-size: 80px;
+    margin-top: 500px;
+    margin-left: 650px;
+    position: absolute;
+    
+}
+h1{
+    margin-left: 10px;
+}
+
+h2{
+    margin-left: 15px;
+    padding-top: 30px;
+    font-size: 22px;
+    position: relative;
+}
+
+.advSearch{
+   color: rgb(3, 3, 3);
+   background-color: rgb(80, 71, 71);
+   border: 2px solid rgb(73, 66, 66);
+   width: 300px;
+   height: 20px;
+   padding-left: 1px;
+ 
+}
+
+table{
+  margin: 20px 0 0 15px;
+  color: rgb(128, 125, 125);
+  font-family: sans-serif;
+  border-collapse: separate;
+  padding: 0;
+}
+
+td {
+    padding: 10px;
+    padding-right: 40px;
+    vertical-align: middle;
+}
+.to-cell{
+    padding-left: 1px;
+    padding-right: 20px;
+ 
+}
+#searchT {
+    display: block;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+.advButton{
+    color: rgb(1, 1, 2);
+    background-color: rgba(95, 95, 248, 0.849);
+    font-size: 20px;
+    width: 180px;
+    position: absolute;
+    margin-left: 760px;
+}
